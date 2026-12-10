@@ -36,7 +36,7 @@ Conceived originally in discrete logic (1998) and scaled for modern platforms, t
 ## Physical Pinout Reference — Stage ALU (`GAL22V10` DIP-24)
 
 Matches the exact pin assignment in `ETAPA_ALU.PLD` for discrete 4-bit nibble cascading:
-
+```text
                  +------\_/------+
      Data Bit 0  | 1          24 | VCC (+5V / +3.3V)
      Data Bit 1  | 2          23 | NC
