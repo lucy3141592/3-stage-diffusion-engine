@@ -11,7 +11,7 @@ identifiers:
     description: "Concept DOI representing all versions"
 date-released: 2026-12-10
 license: CC0-1.0
-repository-code: "https://github.com/lucy3141592/3-stage-difufusion-engine"
+repository-code: "https://github.com/lucy3141592/3-stage-diffusion-engine"
 keywords:
   - diffusion-engine
   - zero-floating-point
