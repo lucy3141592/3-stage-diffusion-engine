@@ -1,0 +1,13 @@
+name: Automated Hardware & C Verification
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install GCC & Icarus Verilog
+        run: sudo apt-get update && sudo apt-get install -y gcc iverilog
+      - name: Compile & Verify C Implementation (32/64/256-bit)
+        run: gcc -O3 -Wall -Wextra motor_3etapas.c -o motor && ./motor
+      - name: Simulate & Verify Verilog RTL Hardware
+        run: iverilog -o sim motor_3etapas.v tb_motor_3etapas.v && vvp sim
