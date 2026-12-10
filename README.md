@@ -31,6 +31,7 @@ Conceived originally in discrete logic (1998) and scaled for modern platforms, t
    STAGE 3:  M3 = X2 * K3 (Shift-Add + Carry)  ---> [ X3 = M3 ^ (M3 >> 14*S) ]
    =====================================================================
                                                     |====[ N ]====> [ OUT / RETRO-LOOP ]
+```
 
 ## Physical Pinout Reference — Stage ALU (`GAL22V10` DIP-24)
 
@@ -50,6 +51,7 @@ Matches the exact pin assignment in `ETAPA_ALU.PLD` for discrete 4-bit nibble ca
              NC  | 11         14 | Q0   (Stage Output Bit 0)
             GND  | 12         13 | NC
                  +---------------+
+```
 * **Archival Record (CERN / Zenodo):**
   * **Version `v1.0` DOI:** https://doi.org/10.5281/zenodo.25030823 (December 10, 2026)
   * **Concept DOI (All Versions):**  https://doi.org/10.5281/zenodo.25030822
