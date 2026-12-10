@@ -31,8 +31,29 @@ Conceived originally in discrete logic (1998) and scaled for modern platforms, t
    STAGE 3:  M3 = X2 * K3 (Shift-Add + Carry)  ---> [ X3 = M3 ^ (M3 >> 14*S) ]
    =====================================================================
                                                     |====[ N ]====> [ OUT / RETRO-LOOP ]
-```
 
+## Physical Pinout Reference — Stage ALU (`GAL22V10` DIP-24)
+
+Matches the exact pin assignment in `ETAPA_ALU.PLD` for discrete 4-bit nibble cascading:
+
+                 +------\_/------+
+     Data Bit 0  | 1          24 | VCC (+5V / +3.3V)
+     Data Bit 1  | 2          23 | NC
+     Data Bit 2  | 3          22 | NC
+     Data Bit 3  | 4          21 | NC
+      Tap Bit 0  | 5          20 | NC
+      Tap Bit 1  | 6  GAL     19 | NC
+      Tap Bit 2  | 7  22V10   18 | COUT (Propagated Carry Out)
+      Tap Bit 3  | 8          17 | Q3   (Stage Output Bit 3)
+  CIN (Carry In) | 9          16 | Q2   (Stage Output Bit 2)
+             NC  | 10         15 | Q1   (Stage Output Bit 1)
+             NC  | 11         14 | Q0   (Stage Output Bit 0)
+            GND  | 12         13 | NC
+                 +---------------+
+* **Archival Record (CERN / Zenodo):**
+  * **Version `v1.0` DOI:** https://doi.org/10.5281/zenodo.25030823 (December 10, 2026)
+  * **Concept DOI (All Versions):**  https://doi.org/10.5281/zenodo.25030822
+  * **Software Heritage SWHID:** `swh:1:dir:845af375febb4b0f3976689dcb6b56d4981f1a50`
 ---
 
 ## 3. Modern Hardware Replacements & Real Physical Limitations
