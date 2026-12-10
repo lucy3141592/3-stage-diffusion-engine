@@ -1,0 +1,31 @@
+================================================================================
+VERIFIED DETERMINISTIC TEST VECTORS (ZERO FLOATING-POINT)
+Architecture: 3-Stage Diffusion Engine (32 / 64 / 256 Bits)
+Author: LuCy | License: CC0 1.0 Public Domain (No Warranties / No Support)
+================================================================================
+
+--- 1. 32-BIT ENGINE (motor_32) | Seed: 0x00000001 ---
+Cycle  1: 0x042741d6
+Cycle  2: 0x23411413
+Cycle  4: 0x6adb34bb
+Cycle  8: 0x361ccc9c
+Cycle 16: 0xaf4534d9
+
+--- 2. 64-BIT ENGINE (motor_64) | Seed: 0x0000000000000001 ---
+Cycle  1: 0xd1c03400400a1ffe
+Cycle  2: 0x4f5b9b8d4e54f8a2
+Cycle  4: 0x9f3c1bfdb077f262
+Cycle  8: 0xd4aeed6b23b2f0ec
+Cycle 16: 0x5613c1b53dec740e
+
+--- 3. 256-BIT ENGINE (motor_256) | Seed: [1, 0, 0, 0] ---
+Cycle  1: 84c94805109ddffe 914e936114e93680 28ea120959f9c0bd 2162d9f3ab4f0b10
+Cycle  2: 12879402170f8fe0 9a12b5e286e62844 d7a3681a9e40cf8d c6dd8eb36b501af1
+Cycle  4: 00c2604e14bbca47 0b3836f1d47faa46 ca1ff0c9a87215aa 9665492cf8994e69
+Cycle  8: 5a30026fc22a5c5d aea2da7324fda1ca 8a61ac239bb633cd 43b67c14b29064ec
+Cycle 16: 907b567609c5b415 d0128467693a8b9a af80c8f1320ed28b 0b3ecaffd30e842c
+
+================================================================================
+Any implementation in C, Verilog, FPGA, or Discrete Logic MUST match these
+exact hexadecimal values bit-for-bit.
+================================================================================

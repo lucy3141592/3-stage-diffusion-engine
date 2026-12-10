@@ -1,0 +1,36 @@
+================================================================================
+PUBLIC DOMAIN LICENSE AND LIABILITY DISCLAIMER (LICENSE_EN.txt)
+Work: 3-Stage Floating-Point-Free Diffusion Architecture (32/64/128/256 Bits)
+Authorship / Signature: LuCy
+================================================================================
+
+PURPOSE AND DEDICATION:
+This architecture, its diagrams, and its reference implementations are released
+completely free of charge into the worldwide public domain, with the express
+wish of its author (LuCy) that this knowledge be used solely for the common
+good, education, scientific research, and constructive technological advancement.
+
+1. FREE LICENSE GRANT (CC0 1.0 UNIVERSAL / THE UNLICENSE)
+The author (LuCy) irrevocably and perpetually waives all copyright, related
+rights, patents, or claims over this work to the fullest extent permitted by
+applicable law.
+
+2. NO-SUPPORT POLICY & COVERAGE BY MODALITY (ALL 3 CASES)
+This repository is a public domain release archive. The author (LuCy) provides
+NO technical support, maintenance, or consulting.
+- CASE A (Reconfigurable Hardware - Verilog/FPGA/ASIC): User assumes timing
+  closure, thermal dissipation, and electrical stability verification.
+- CASE B (Native Software / MCU - C/C++): User assumes memory, concurrency,
+  and security validation in their runtime environment.
+- CASE C (Discrete Logic / PLD - WinCUPL/GAL22V10/SOIC): Author assumes no
+  liability for electrical damage, parasitic oscillations, or PCB failures.
+
+3. ABSOLUTE DISCLAIMER OF LIABILITY ("AS-IS")
+THIS WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. IN NO EVENT SHALL
+THE AUTHOR (LuCy) BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, OR
+CONSEQUENTIAL DAMAGES ARISING FROM USE OR MISUSE BY THIRD PARTIES. THE USER
+ASSUMES 100% OF TECHNICAL, LEGAL, AND ETHICAL RESPONSIBILITY.
+
+Freely shared by LuCy, from the deserts of sand to the entire community, with
+the wish that it serves to build and do good.
+================================================================================

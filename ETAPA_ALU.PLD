@@ -1,0 +1,30 @@
+/* Archivo: ETAPA_ALU.PLD - Autor: LuCy (Dominio Publico CC0 - Sin Garantias / Sin Soporte) */
+Name     Motor3Etapas ;
+PartNo   00 ;
+Date     2026 ;
+Revision 01 ;
+Designer LuCy ;
+Device   g22v10 ;
+
+PIN [1..4]   = [D0..D3] ;    /* Bits de entrada */
+PIN [5..8]   = [T0..T3] ;    /* Taps desplazados (17, 11, 15, 14) */
+PIN 9        = CIN ;         /* Acarreo previo */
+PIN [14..17] = [Q0..Q3] ;    /* Salida etapa */
+PIN 18       = COUT ;        /* Acarreo propagado */
+
+X0 = D0 $ T0 ;
+X1 = D1 $ T1 ;
+X2 = D2 $ T2 ;
+X3 = D3 $ T3 ;
+
+Q0   = X0 $ CIN ;
+C1   = X0 & CIN ;
+
+Q1   = X1 $ C1 ;
+C2   = X1 & C1 ;
+
+Q2   = X2 $ C2 ;
+C3   = X2 & C2 ;
+
+Q3   = X3 $ C3 ;
+COUT = X3 & C3 ;

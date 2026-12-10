@@ -1,0 +1,37 @@
+================================================================================
+LICENCIA DE DOMINIO PÚBLICO Y EXENCIÓN DE RESPONSABILIDAD (LICENSE.txt)
+Obra: Arquitectura de Difusión en 3 Etapas sin Punto Flotante (32/64/128/256 Bits)
+Autoría / Firma: LuCy
+================================================================================
+
+PROPÓSITO Y DEDICATORIA:
+Esta arquitectura, sus diagramas y sus implementaciones se liberan de forma
+totalmente gratuita al dominio público mundial, con el deseo expreso de su autor
+(LuCy) de que este conocimiento sea utilizado únicamente para el bien común, la
+educación, la ciencia y el desarrollo tecnológico constructivo.
+
+1. CONCESIÓN DE LICENCIA LIBRE (CC0 1.0 UNIVERSAL / THE UNLICENSE)
+El autor (LuCy) renuncia irrevocable y perpetuamente a todos sus derechos de
+autor, derechos conexos, patentes o reclamaciones sobre esta obra en la máxima
+extensión permitida por la legislación aplicable.
+
+2. POLÍTICA DE NO SOPORTE Y COBERTURA POR MODALIDAD (LOS 3 CASOS)
+Este repositorio es una liberación pública abierta ("release archive"). El autor
+(LuCy) NO ofrece soporte técnico, mantenimiento ni consultoría.
+- CASO A (Hardware Reconfigurable - Verilog/FPGA/ASIC): El usuario asume la
+  verificación de timing, consumo térmico y estabilidad eléctrica.
+- CASO B (Software Nativo / MCU - C/C++): El usuario asume la validación de
+  memoria, concurrencia y seguridad en su entorno.
+- CASO C (Lógica Discreta / PLD - WinCUPL/GAL22V10/SOIC): El autor no asume
+  responsabilidad por daños eléctricos, oscilaciones parásitas o fallos en PCB.
+
+3. EXENCIÓN ABSOLUTA DE RESPONSABILIDAD ("AS-IS")
+EL MATERIAL SE ENTREGA "TAL CUAL" ("AS IS"), SIN GARANTÍAS DE NINGÚN TIPO.
+EN NINGÚN CASO EL AUTOR (LuCy) SERÁ RESPONSABLE POR DAÑOS DIRECTOS, INDIRECTOS,
+INCIDENTALES, ESPECIALES O CONSECUENTES DERIVADOS DEL USO O MAL USO POR PARTE
+DE TERCEROS. EL USUARIO ASUME EL 100% DE LA RESPONSABILIDAD TÉCNICA, LEGAL Y
+ÉTICA SOBRE SU APLICACIÓN FINAL.
+
+Compartido libremente por LuCy, desde los desiertos de arena hacia toda la
+comunidad, con el deseo de que sirva para construir y hacer el bien.
+================================================================================
