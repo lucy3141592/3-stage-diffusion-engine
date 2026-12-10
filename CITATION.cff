@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this architecture, RTL, or software in your work, please cite it as below."
+title: "3-Stage Floating-Point-Free Diffusion Engine (32/64/128/256-bit Verilog RTL, C99 & PLD)"
+authors:
+  - alias: "LuCy"
+version: "1.0"
+doi: "10.5281/zenodo.25030823"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25030822"
+    description: "Concept DOI representing all versions"
+date-released: 2026-12-10
+license: CC0-1.0
+repository-code: "https://github.com"
+keywords:
+  - diffusion-engine
+  - zero-floating-point
+  - verilog
+  - pld
+  - gal22v10
+  - discrete-logic
+  - deterministic-prng
